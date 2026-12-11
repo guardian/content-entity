@@ -1,4 +1,4 @@
-addSbtPlugin("com.gu" % "sbt-scrooge-typescript" % "4.0.2")
+addSbtPlugin("com.gu" % "sbt-scrooge-typescript" % "5.0.0")
 
 addSbtPlugin("com.github.sbt" % "sbt-release" % "1.4.0")
 
